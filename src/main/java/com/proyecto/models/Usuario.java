@@ -55,7 +55,6 @@ public class Usuario {
         return password;
     }
 
-
     //- - - - - - - SETTERS - - - - - - -
     public void setId(Long id) {
         this.id = id;
